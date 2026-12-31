@@ -26,7 +26,7 @@
     "fastify": "^5.12.7",
     "googleapis": "^190.0.0",
     "ical.js": "^2.2.1",
-    "node-cron": "^4.6.0",
+    "node-cron": "^4.6.2",
     "tsdav": "^2.5.1",
     "undici": "^8.13.1"
   },
